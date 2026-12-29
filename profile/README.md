@@ -1,6 +1,5 @@
 # Elysia-Stack
 
-<img width="1312" height="1199" alt="image" src="https://github.com/user-attachments/assets/c27451e5-58bd-4239-abd6-fdf5a613e67a" />
 
 **A Bun-native application ecosystem powered by Elysia.**
 
